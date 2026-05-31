@@ -1,0 +1,1156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Sabotage Spike — A Masterclass with Ramon Osa</title>
+<meta name="description" content="The hidden reason you stop right before the breakthrough — and how to finally let yourself have it. A live 2-hour masterclass with Ramon Osa, June 22.">
+<meta property="og:title" content="The Sabotage Spike — A Masterclass with Ramon Osa">
+<meta property="og:description" content="The hidden reason you stop right before the breakthrough — and how to finally let yourself have it.">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+/* ====================================================================
+   THE SABOTAGE SPIKE — MASTERCLASS LANDING PAGE
+   Brand: Creating Through Energy
+   Mode toggle: change <body data-mode="live"> to data-mode="evergreen"
+   on June 23 to switch the page from launch to evergreen.
+   ==================================================================== */
+
+:root {
+  --black: #0D0D14;
+  --black-soft: #15151E;
+  --gold: #C8A96E;
+  --gold-bright: #D9BC85;
+  --cream: #F5EDD8;
+  --cream-soft: #EFE6CD;
+  --text: #F5EDD8;
+  --text-dim: rgba(245, 237, 216, 0.65);
+  --text-faint: rgba(245, 237, 216, 0.4);
+  --border: rgba(200, 169, 110, 0.2);
+  --border-bright: rgba(200, 169, 110, 0.5);
+
+  --serif: 'Cormorant Garamond', Georgia, serif;
+  --sans: 'Jost', -apple-system, sans-serif;
+
+  --max-w: 1180px;
+  --content-w: 760px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--black);
+  color: var(--text);
+  font-family: var(--sans);
+  font-weight: 300;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* ====================================================================
+   ATMOSPHERE — subtle gold gradient haze + grain overlay
+   ==================================================================== */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 50% at 50% 0%, rgba(200, 169, 110, 0.08), transparent 70%),
+    radial-gradient(ellipse 60% 40% at 80% 100%, rgba(200, 169, 110, 0.05), transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.4'/%3E%3C/svg%3E");
+  opacity: 0.03;
+  pointer-events: none;
+  z-index: 1;
+}
+
+main { position: relative; z-index: 2; }
+
+/* ====================================================================
+   TYPOGRAPHY
+   ==================================================================== */
+h1, h2, h3, h4 {
+  font-family: var(--serif);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  line-height: 1.15;
+}
+
+.eyebrow {
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 0.32em;
+  color: var(--gold);
+}
+
+p { font-weight: 300; }
+
+a { color: inherit; text-decoration: none; }
+
+/* ====================================================================
+   LAYOUT
+   ==================================================================== */
+.container {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.content {
+  max-width: var(--content-w);
+  margin: 0 auto;
+}
+
+section { padding: 6rem 0; position: relative; }
+
+@media (max-width: 768px) {
+  section { padding: 4rem 0; }
+  .container { padding: 0 1.5rem; }
+}
+
+/* ====================================================================
+   NAVIGATION
+   ==================================================================== */
+.nav {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 2rem;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-brand {
+  font-family: var(--serif);
+  font-size: 1.1rem;
+  font-style: italic;
+  color: var(--cream);
+  letter-spacing: 0.02em;
+}
+
+.nav-brand span { color: var(--gold); }
+
+.nav-meta {
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+}
+
+@media (max-width: 640px) {
+  .nav-meta { display: none; }
+}
+
+/* ====================================================================
+   HERO
+   ==================================================================== */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding-top: 6rem;
+  padding-bottom: 4rem;
+  position: relative;
+}
+
+.hero-inner { text-align: center; }
+
+.hero-eyebrow {
+  margin-bottom: 2.5rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.hero-eyebrow::before, .hero-eyebrow::after {
+  content: '';
+  width: 40px;
+  height: 1px;
+  background: var(--border-bright);
+}
+
+.hero h1 {
+  font-size: clamp(2.5rem, 6.5vw, 5rem);
+  font-weight: 400;
+  margin-bottom: 1.5rem;
+  letter-spacing: -0.02em;
+}
+
+.hero h1 .accent {
+  color: var(--gold);
+  font-style: italic;
+  font-weight: 300;
+}
+
+.hero-sub {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(1.15rem, 2.2vw, 1.5rem);
+  color: var(--text-dim);
+  max-width: 620px;
+  margin: 0 auto 3rem;
+  line-height: 1.4;
+}
+
+.hero-meta {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 3rem;
+  flex-wrap: wrap;
+}
+
+.hero-meta-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.hero-meta-label {
+  font-size: 0.65rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+}
+
+.hero-meta-value {
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  color: var(--cream);
+  letter-spacing: 0.01em;
+}
+
+/* Evergreen mode hides the live meta */
+body[data-mode="evergreen"] .live-only { display: none !important; }
+body[data-mode="live"] .evergreen-only { display: none !important; }
+
+/* ====================================================================
+   CTA BUTTON
+   ==================================================================== */
+.cta {
+  display: inline-block;
+  padding: 1.1rem 2.5rem;
+  background: var(--gold);
+  color: var(--black);
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.cta::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--gold-bright);
+  transform: translateY(100%);
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: 0;
+}
+
+.cta:hover::before { transform: translateY(0); }
+.cta span { position: relative; z-index: 1; }
+.cta:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(200, 169, 110, 0.25); }
+
+.cta-secondary {
+  background: transparent;
+  color: var(--gold);
+  border: 1px solid var(--gold);
+}
+
+.cta-secondary::before { background: var(--gold); }
+.cta-secondary:hover { color: var(--black); }
+
+.cta-note {
+  margin-top: 1.2rem;
+  font-size: 0.75rem;
+  color: var(--text-faint);
+  letter-spacing: 0.1em;
+}
+
+/* ====================================================================
+   DIVIDER
+   ==================================================================== */
+.divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 3rem auto;
+  gap: 1.5rem;
+  max-width: 240px;
+}
+
+.divider::before, .divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+.divider-ornament {
+  color: var(--gold);
+  font-family: var(--serif);
+  font-size: 1.2rem;
+}
+
+/* ====================================================================
+   DEFINITION BLOCK — the named wound
+   ==================================================================== */
+.definition {
+  background: var(--black-soft);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.definition-inner {
+  max-width: 680px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.definition-label {
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 1.5rem;
+}
+
+.definition-term {
+  font-family: var(--serif);
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  font-weight: 500;
+  margin-bottom: 0.4rem;
+  letter-spacing: -0.01em;
+}
+
+.definition-pron {
+  font-family: var(--serif);
+  font-style: italic;
+  color: var(--text-faint);
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+}
+
+.definition-pos {
+  font-family: var(--serif);
+  font-style: italic;
+  color: var(--text-dim);
+  font-size: 0.95rem;
+  margin-bottom: 2rem;
+}
+
+.definition-body {
+  font-family: var(--serif);
+  font-size: 1.35rem;
+  line-height: 1.55;
+  color: var(--cream);
+  font-weight: 300;
+}
+
+.definition-body em {
+  color: var(--gold);
+  font-style: italic;
+}
+
+/* ====================================================================
+   STORY / NARRATIVE SECTION
+   ==================================================================== */
+.story h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.story h2 em { color: var(--gold); font-weight: 300; }
+
+.story-body p {
+  font-size: 1.15rem;
+  line-height: 1.75;
+  margin-bottom: 1.5rem;
+  color: var(--cream);
+}
+
+.story-body p:first-of-type::first-letter {
+  font-family: var(--serif);
+  font-size: 4rem;
+  color: var(--gold);
+  float: left;
+  line-height: 0.85;
+  margin: 0.3rem 0.6rem 0 0;
+  font-weight: 500;
+}
+
+.pullquote {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  text-align: center;
+  color: var(--gold);
+  margin: 3rem auto;
+  max-width: 600px;
+  line-height: 1.3;
+  position: relative;
+  padding: 2rem 0;
+}
+
+.pullquote::before, .pullquote::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 1px;
+  background: var(--border-bright);
+}
+
+.pullquote::before { top: 0; }
+.pullquote::after { bottom: 0; }
+
+/* ====================================================================
+   THREE-PILLAR SECTION (experience / learn / take with you)
+   ==================================================================== */
+.pillars {
+  background: var(--black-soft);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.pillars h2 {
+  text-align: center;
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  margin-bottom: 4rem;
+}
+
+.pillar-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3rem;
+}
+
+@media (max-width: 860px) {
+  .pillar-grid { grid-template-columns: 1fr; gap: 3rem; }
+}
+
+.pillar {
+  text-align: center;
+  position: relative;
+}
+
+.pillar-num {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 3rem;
+  color: var(--gold);
+  opacity: 0.5;
+  margin-bottom: 1rem;
+  line-height: 1;
+}
+
+.pillar-label {
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 1rem;
+}
+
+.pillar h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: var(--cream);
+}
+
+.pillar p {
+  font-size: 0.98rem;
+  color: var(--text-dim);
+  line-height: 1.7;
+}
+
+/* ====================================================================
+   WHO THIS IS FOR
+   ==================================================================== */
+.for-you h2 {
+  text-align: center;
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  margin-bottom: 1rem;
+}
+
+.for-you-sub {
+  text-align: center;
+  font-family: var(--serif);
+  font-style: italic;
+  color: var(--text-dim);
+  font-size: 1.15rem;
+  margin-bottom: 4rem;
+}
+
+.recognize-list {
+  list-style: none;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.recognize-list li {
+  padding: 1.25rem 0 1.25rem 2.5rem;
+  border-bottom: 1px solid var(--border);
+  font-size: 1.1rem;
+  line-height: 1.55;
+  color: var(--cream);
+  position: relative;
+  font-weight: 300;
+}
+
+.recognize-list li::before {
+  content: '✦';
+  position: absolute;
+  left: 0;
+  top: 1.25rem;
+  color: var(--gold);
+  font-size: 0.9rem;
+}
+
+.recognize-list li:last-child { border-bottom: none; }
+
+/* ====================================================================
+   ABOUT RAMON
+   ==================================================================== */
+.about {
+  background: var(--black-soft);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.about-inner {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+@media (max-width: 860px) {
+  .about-inner { grid-template-columns: 1fr; gap: 2.5rem; text-align: center; }
+}
+
+.about-portrait {
+  aspect-ratio: 4/5;
+  background: linear-gradient(135deg, var(--black) 0%, var(--gold) 200%);
+  border: 1px solid var(--border-bright);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 320px;
+  margin: 0 auto;
+}
+
+.about-portrait::after {
+  content: 'PORTRAIT';
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--sans);
+  font-size: 0.65rem;
+  letter-spacing: 0.3em;
+  color: var(--text-faint);
+}
+
+.about h2 {
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+  margin-bottom: 1.5rem;
+}
+
+.about h2 em { color: var(--gold); font-weight: 300; }
+
+.about-body p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--text-dim);
+  margin-bottom: 1.1rem;
+}
+
+.about-body strong {
+  color: var(--cream);
+  font-weight: 400;
+}
+
+/* ====================================================================
+   PRICING
+   ==================================================================== */
+.pricing h2 {
+  text-align: center;
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  margin-bottom: 1rem;
+}
+
+.pricing-sub {
+  text-align: center;
+  font-family: var(--serif);
+  font-style: italic;
+  color: var(--text-dim);
+  font-size: 1.15rem;
+  margin-bottom: 4rem;
+}
+
+.price-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+@media (max-width: 760px) {
+  .price-grid { grid-template-columns: 1fr; }
+}
+
+.price-card {
+  background: var(--black-soft);
+  border: 1px solid var(--border);
+  padding: 3rem 2.5rem;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.3s ease;
+}
+
+.price-card:hover { border-color: var(--border-bright); }
+
+.price-card.featured {
+  border-color: var(--gold);
+  background: linear-gradient(180deg, var(--black-soft) 0%, rgba(200, 169, 110, 0.04) 100%);
+}
+
+.price-badge {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--gold);
+  color: var(--black);
+  font-family: var(--sans);
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  padding: 0.5rem 1.25rem;
+}
+
+.price-name {
+  font-family: var(--serif);
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: var(--cream);
+}
+
+.price-tag {
+  font-family: var(--serif);
+  font-size: 3rem;
+  font-weight: 500;
+  color: var(--gold);
+  margin: 1.5rem 0;
+  line-height: 1;
+}
+
+.price-tag .price-unit {
+  font-size: 1rem;
+  color: var(--text-dim);
+  font-weight: 400;
+  font-family: var(--sans);
+  letter-spacing: 0.05em;
+}
+
+.price-desc {
+  font-size: 0.95rem;
+  color: var(--text-dim);
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+  min-height: 2.8em;
+}
+
+.price-features {
+  list-style: none;
+  margin-bottom: 2rem;
+  flex: 1;
+}
+
+.price-features li {
+  padding: 0.6rem 0 0.6rem 1.5rem;
+  font-size: 0.95rem;
+  color: var(--cream);
+  position: relative;
+  line-height: 1.5;
+}
+
+.price-features li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: var(--gold);
+  font-weight: 400;
+}
+
+.price-card .cta { width: 100%; text-align: center; }
+
+/* ====================================================================
+   FAQ
+   ==================================================================== */
+.faq {
+  background: var(--black-soft);
+  border-top: 1px solid var(--border);
+}
+
+.faq h2 {
+  text-align: center;
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  margin-bottom: 4rem;
+}
+
+.faq-list { max-width: 720px; margin: 0 auto; }
+
+.faq-item {
+  border-bottom: 1px solid var(--border);
+  padding: 1.5rem 0;
+}
+
+.faq-item:first-child { border-top: 1px solid var(--border); }
+
+.faq-q {
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  color: var(--cream);
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  font-weight: 400;
+}
+
+.faq-q::-webkit-details-marker { display: none; }
+
+.faq-q::after {
+  content: '+';
+  color: var(--gold);
+  font-family: var(--sans);
+  font-size: 1.5rem;
+  font-weight: 300;
+  transition: transform 0.3s ease;
+  line-height: 1;
+  margin-top: 0.1rem;
+}
+
+details[open] .faq-q::after { transform: rotate(45deg); }
+
+.faq-a {
+  padding-top: 1rem;
+  color: var(--text-dim);
+  line-height: 1.7;
+  font-size: 1rem;
+}
+
+/* ====================================================================
+   FINAL CTA
+   ==================================================================== */
+.final {
+  text-align: center;
+  padding: 8rem 0;
+}
+
+.final h2 {
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
+  margin-bottom: 2rem;
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.final h2 em { color: var(--gold); font-weight: 300; }
+
+.final p {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 1.3rem;
+  color: var(--text-dim);
+  margin-bottom: 3rem;
+  max-width: 540px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ====================================================================
+   FOOTER
+   ==================================================================== */
+footer {
+  border-top: 1px solid var(--border);
+  padding: 3rem 0;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--text-faint);
+  letter-spacing: 0.1em;
+}
+
+footer a { color: var(--text-dim); }
+footer a:hover { color: var(--gold); }
+
+/* ====================================================================
+   ANIMATIONS — staggered reveal on load
+   ==================================================================== */
+@keyframes rise {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.hero-eyebrow { animation: rise 0.8s ease 0.05s both; }
+.hero h1 { animation: rise 0.9s ease 0.15s both; }
+.hero-sub { animation: rise 0.9s ease 0.3s both; }
+.hero-meta { animation: rise 0.9s ease 0.45s both; }
+.hero .cta { animation: rise 0.9s ease 0.6s both; }
+.hero .cta-note { animation: rise 0.9s ease 0.75s both; }
+
+/* Respect reduced motion preferences and provide a safe fallback */
+@media (prefers-reduced-motion: reduce) {
+  .hero-eyebrow, .hero h1, .hero-sub, .hero-meta, .hero .cta, .hero .cta-note {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}
+</style>
+</head>
+
+<body data-mode="live">
+
+<main>
+
+<!-- ====================================================================
+     NAVIGATION
+     ==================================================================== -->
+<nav class="nav">
+  <a href="https://creatingthroughenergy.com" class="nav-brand">Creating Through <span>Energy</span></a>
+  <div class="nav-meta">A Masterclass</div>
+</nav>
+
+<!-- ====================================================================
+     HERO
+     ==================================================================== -->
+<section class="hero">
+  <div class="container hero-inner">
+
+    <div class="hero-eyebrow">
+      <span class="eyebrow live-only">Live Masterclass · June 22</span>
+      <span class="eyebrow evergreen-only">On-Demand Masterclass</span>
+    </div>
+
+    <h1>The Sabotage <span class="accent">Spike</span></h1>
+
+    <p class="hero-sub">
+      The hidden reason you stop right before the breakthrough —<br>
+      and how to finally let yourself have it.
+    </p>
+
+    <div class="hero-meta live-only">
+      <div class="hero-meta-item">
+        <span class="hero-meta-label">Date</span>
+        <span class="hero-meta-value">Monday, June 22</span>
+      </div>
+      <div class="hero-meta-item">
+        <span class="hero-meta-label">Time</span>
+        <span class="hero-meta-value">8:00 AM Pacific</span>
+      </div>
+      <div class="hero-meta-item">
+        <span class="hero-meta-label">Format</span>
+        <span class="hero-meta-value">Live on Zoom</span>
+      </div>
+    </div>
+
+    <a href="https://creatingthroughenergy.thrivecart.com/the-sabotage-spike-masterclass/" class="cta">
+      <span class="live-only">Save Your Seat</span>
+      <span class="evergreen-only">Get Instant Access</span>
+    </a>
+
+    <div class="cta-note live-only">Replay included · Lifetime access</div>
+    <div class="cta-note evergreen-only">Watch anytime · Lifetime access</div>
+
+  </div>
+</section>
+
+<!-- ====================================================================
+     THE NAMED WOUND
+     ==================================================================== -->
+<section class="definition">
+  <div class="container">
+    <div class="definition-inner">
+      <div class="definition-label">The Pattern, Named</div>
+      <h2 class="definition-term">Sabotage Spike</h2>
+      <div class="definition-pron">/ˈsab.ə.tɑːʒ spaɪk/</div>
+      <div class="definition-pos">noun.</div>
+      <p class="definition-body">
+        That thing that happens right when your life is about to change for the better. The pull-back. The reason the door closes the second it cracks open. <em>It's not weakness. It's not laziness. It's your body trying to keep you safe from a life it doesn't recognize yet.</em>
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================================
+     STORY / NARRATIVE
+     ==================================================================== -->
+<section class="story">
+  <div class="container content">
+
+    <h2>You've been <em>so close.</em></h2>
+
+    <div class="story-body">
+
+      <p>You've done the work. The journaling, the visualizations, the affirmations, the years of inner inquiry. You can feel it — the version of your life that's just on the other side of this threshold.</p>
+
+      <p>And then something happens.</p>
+
+      <p>The deal you were about to close mysteriously stalls. You skip the workout right when it was finally feeling easy. You pull back from the man who's actually showing up. You let the money slip through your hands within weeks of receiving it. You shrink in the moment you were supposed to be seen.</p>
+
+      <p>And every time, you blame yourself. You tell yourself you don't want it badly enough. That something is broken in you. That maybe this isn't actually for you.</p>
+
+    </div>
+
+    <p class="pullquote">It's not you. It's the spike. And once you can feel it, you can move through it.</p>
+
+    <div class="story-body">
+
+      <p>Every time you get close to a life your body hasn't lived yet, something in you flinches. Not because something is wrong with you. Because something is <em>changing</em>.</p>
+
+      <p>This is what no one teaches in the mindset work. Affirmations don't quiet a spike. Manifestation routines don't override it. You can't think your way out of a biological reflex.</p>
+
+      <p>You have to teach your body that the new is safe. And that is a different skill entirely.</p>
+
+      <p>That's what this masterclass is for.</p>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ====================================================================
+     THREE PILLARS — experience / learn / take with you
+     ==================================================================== -->
+<section class="pillars">
+  <div class="container">
+
+    <h2>Inside the Masterclass</h2>
+
+    <div class="pillar-grid">
+
+      <div class="pillar">
+        <div class="pillar-num">I.</div>
+        <div class="pillar-label">What You'll Experience</div>
+        <h3>Two Hours Live With Ramon</h3>
+        <p>A 2-hour live teaching on the nervous system pattern that fires right before every breakthrough — the same work I do with private clients to dissolve the reflex that's been costing them the wins they're so close to.</p>
+      </div>
+
+      <div class="pillar">
+        <div class="pillar-num">II.</div>
+        <div class="pillar-label">What You'll Learn</div>
+        <h3>The Spike Protocol</h3>
+        <p>Not another mindset reframe. The exact practice I walk private clients through to catch the pull-back the moment it starts — so the next time you feel yourself reaching for the brakes, you have something that actually works in your body, not just your head.</p>
+      </div>
+
+      <div class="pillar">
+        <div class="pillar-num">III.</div>
+        <div class="pillar-label">What You'll Take With You</div>
+        <h3>Lifetime Access</h3>
+        <p>Can't attend live? You'll still get full access. The recording is yours to keep, watch whenever, and revisit anytime. Given the nature of this work, most people watch it more than once.</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ====================================================================
+     WHO THIS IS FOR
+     ==================================================================== -->
+<section class="for-you">
+  <div class="container content">
+
+    <h2>This Is For You If…</h2>
+    <p class="for-you-sub">You'll know within the first three.</p>
+
+    <ul class="recognize-list">
+      <li>You've done years of inner work — and still feel the same patterns running underneath.</li>
+      <li>You manifest the thing, then watch yourself push it away.</li>
+      <li>Money comes in and leaves just as fast.</li>
+      <li>You shrink the moment you're about to be seen.</li>
+      <li>You stop right when something starts working — and you don't know why.</li>
+      <li>You know exactly what to do. You just can't seem to let yourself do it.</li>
+    </ul>
+
+  </div>
+</section>
+
+<!-- ====================================================================
+     ABOUT RAMON
+     ==================================================================== -->
+<section class="about">
+  <div class="container">
+    <div class="about-inner">
+
+      <div class="about-portrait"></div>
+
+      <div class="about-body">
+        <h2>Taught by <em>Ramon Osa</em></h2>
+        <p><strong>Creator of Creating Through Energy.</strong> Ramon teaches nervous system recalibration, subconscious reprogramming, and identity-level transformation to growth-minded women who've outgrown classical mindset work.</p>
+        <p>His method blends two decades of study in Neville Goddard, Joe Dispenza, and the broader manifestation lineage with the somatic, nervous system, and identity-shift work that the next chapter of this field requires.</p>
+        <p>His positioning is simple: <strong>build success from safety, not survival.</strong></p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ====================================================================
+     PRICING
+     ==================================================================== -->
+<section class="pricing" id="pricing">
+  <div class="container">
+
+    <h2>Two Ways In</h2>
+    <p class="pricing-sub">Choose what fits where you are.</p>
+
+    <div class="price-grid">
+
+      <div class="price-card featured">
+        <div class="price-badge">Most Choose This</div>
+        <div class="price-name">Inner Circle Membership</div>
+        <p class="price-desc">This masterclass — free. Plus every future masterclass. Plus monthly Q&amp;A with Ramon.</p>
+        <div class="price-tag">$47<span class="price-unit"> / month</span></div>
+        <ul class="price-features">
+          <li>The Sabotage Spike — free</li>
+          <li>Every future monthly masterclass — free</li>
+          <li>Monthly live Q&amp;A with Ramon</li>
+          <li>Cancel anytime</li>
+        </ul>
+        <a href="https://creatingthroughenergy.thrivecart.com/the-sabotage-spike-masterclass/" class="cta"><span>Join the Inner Circle</span></a>
+      </div>
+
+      <div class="price-card">
+        <div class="price-name">The Sabotage Spike</div>
+        <p class="price-desc">One-time access to this masterclass and its recording.</p>
+        <div class="price-tag">$97<span class="price-unit"> · one-time</span></div>
+        <ul class="price-features">
+          <li>Two-hour live teaching</li>
+          <li>Lifetime access to the recording</li>
+          <li>The Spike Protocol practice</li>
+        </ul>
+        <a href="https://creatingthroughenergy.thrivecart.com/the-sabotage-spike-masterclass/" class="cta cta-secondary"><span>Get Single Access</span></a>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ====================================================================
+     FAQ
+     ==================================================================== -->
+<section class="faq">
+  <div class="container content">
+
+    <h2>Questions</h2>
+
+    <div class="faq-list">
+
+      <details class="faq-item">
+        <summary class="faq-q">What if I can't attend live?</summary>
+        <p class="faq-a">You'll get the full recording within 24 hours of the class. Lifetime access. Watch when it works for you — and as many times as you need.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">How is this different from your other masterclasses?</summary>
+        <p class="faq-a">Worthiness Gap named the wound around <em>deserving</em>. The Sabotage Spike names the wound around <em>keeping it</em> — what happens in your body the moment you're about to have the thing you've been asking for. Different layer, different practice.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">I've done a lot of inner work already. Will this be too basic?</summary>
+        <p class="faq-a">This work is for the woman who's done the mindset work and still hits the same patterns. If anything, it tends to be the women with the most years of inner work who find the spike most acutely — because they've spent years trying to think their way past a biological reflex.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">Is the Inner Circle a contract?</summary>
+        <p class="faq-a">No. It's $47/month, cancel anytime, no questions. Most members stay because the math makes sense — one masterclass alone is worth more than two months of membership.</p>
+      </details>
+
+      <details class="faq-item">
+        <summary class="faq-q">Is there a refund policy?</summary>
+        <p class="faq-a">Because of the digital nature of the masterclass and immediate access to recordings, all sales are final. If you have a concern, write me directly and I'll respond personally.</p>
+      </details>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ====================================================================
+     FINAL CTA
+     ==================================================================== -->
+<section class="final">
+  <div class="container">
+
+    <h2>You're <em>so close.</em><br>Let's make it stick.</h2>
+    <p>Monday, June 22 · 8:00 AM Pacific · Live on Zoom</p>
+
+    <a href="https://creatingthroughenergy.thrivecart.com/the-sabotage-spike-masterclass/" class="cta">
+      <span class="live-only">Save Your Seat</span>
+      <span class="evergreen-only">Get Instant Access</span>
+    </a>
+
+    <div class="cta-note live-only">Replay included · Lifetime access</div>
+    <div class="cta-note evergreen-only">Watch anytime · Lifetime access</div>
+
+  </div>
+</section>
+
+<!-- ====================================================================
+     FOOTER
+     ==================================================================== -->
+<footer>
+  <div class="container">
+    <p>© Creating Through Energy · <a href="https://creatingthroughenergy.com">creatingthroughenergy.com</a></p>
+  </div>
+</footer>
+
+</main>
+
+</body>
+</html>
